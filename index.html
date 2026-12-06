@@ -48,8 +48,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:8;display:flex;justify-content:c
 .mascot{position:absolute;z-index:-2;top:-31px;left:0;width:46px;height:46px;transition:transform .6s var(--spring);pointer-events:none}
 .links{position:relative;display:flex;gap:2px;padding:5px}
 .links a{position:relative;z-index:1;text-decoration:none;color:#27314f;font-size:15px;font-weight:500;padding:9px 18px;border-radius:999px;white-space:nowrap;transition:color .25s}
-.links a:hover{color:var(--blue)}
-.links a[aria-current=true]{color:#fff}
+.links a.on{color:#fff}
 .links a:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
 .ind{position:absolute;top:0;left:0;border-radius:999px;opacity:0;pointer-events:none;transition:transform .55s var(--spring),width .55s var(--spring),height .3s,opacity .25s}
 .links .ind{background:var(--blue);box-shadow:0 8px 18px -8px rgba(47,107,255,.9)}
@@ -148,7 +147,7 @@ h2 .rn{position:relative}
 .tl b{display:block;font-size:18px;font-weight:600;line-height:1.3}
 .tl p{margin:8px 0 0;color:var(--dsoft);font-size:15px}
 .when{display:inline-block;font:500 12.5px/1 var(--mono);color:#dbe5ff;background:rgba(47,107,255,.22);border:1px solid rgba(109,149,255,.35);border-radius:999px;padding:6px 10px;margin:0 0 8px;white-space:nowrap}
-.skills{display:grid;gap:12px;margin-top:24px}
+.skills{display:grid;gap:12px}
 .skill{padding:18px 20px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid var(--dline)}
 .skill h3{font-size:16px;margin:0 0 10px;font-weight:600}
 .tags{display:flex;flex-wrap:wrap;gap:8px}
@@ -321,10 +320,7 @@ footer{background:var(--deep);color:#8b9bc2;font-size:14px;border-top:1px solid 
     <p class="intro" data-k="lI">Pengalaman di operasional dan keuangan adalah alasan alat yang saya bangun benar-benar terpakai.</p>
     <div class="tl2">
       <div>
-        <h3 class="tcap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg><span data-k="edT">Pendidikan</span></h3>
-        <ol class="tl">
-          <li class="now"><span class="n" aria-hidden="true">1</span><div><span class="when" data-k="t3w">Sedang berjalan</span><b data-k="t3b">S1 Akuntansi, Universitas Terbuka</b></div></li>
-        </ol>
+        <h3 class="tcap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7Z"/></svg><span data-k="skT">Keahlian</span></h3>
         <div class="skills">
           <div class="skill"><h3 data-k="g1">Kemampuan AI</h3><div class="tags"><span data-k="g1a">Membangun aplikasi dengan AI</span><span data-k="g1b">Chatbot</span><span data-k="g1c">Prompt design</span><span data-k="g1d">Otomasi alur kerja</span><span data-k="g1e">Konten &amp; desain dengan AI</span><span data-k="g1f">Terjemahan dengan AI</span></div></div>
           <div class="skill"><h3 data-k="g2">Bisnis &amp; keuangan</h3><div class="tags"><span data-k="g2a">Pembukuan &amp; jurnal</span><span data-k="g2b">Rekonsiliasi bank</span><span data-k="g2c">Neraca</span><span data-k="g2d">Laba kotor</span><span data-k="g2e">Petty cash</span><span data-k="g2f">Manajemen tim</span></div></div>
@@ -474,7 +470,7 @@ footer{background:var(--deep);color:#8b9bc2;font-size:14px;border-top:1px solid 
 <script>
 {
 const EN={gH:"Work you can see",gI:"Real screenshots of the website and systems I built.",gt1:"singapower.com",gt2:"Power calculator",gt3:"Three languages",gt4:"Kentford ERP",
-nh:"Home",na:"About",np:"Portfolio",nc:"Contact",tProj:"Projects",tGal:"Gallery",tMap:"System map",edT:"Education",eb4:"Experience",sc:"Scroll",hn:"all of it built with AI",
+nh:"Home",na:"About",np:"Portfolio",nc:"Contact",tProj:"Projects",tGal:"Gallery",tMap:"System map",skT:"Skills",eb4:"Experience",sc:"Scroll",hn:"all of it built with AI",
 aH:"From the books to AI systems",
 st:"Open to AI Specialist roles",ctaP:"See my work",ctaW:"Chat on WhatsApp",top:"Back to top ↑",
 role1:"AI Specialist with a background in ",role2:"finance & operations",role3:"",
@@ -501,9 +497,7 @@ c3:"Build with AI",c3p:"I use AI as a partner for coding, writing, design and tr
 c4:"Use it and improve it",c4p:"Systems go straight into the team’s daily work, and their feedback drives the next round of improvements.",
 lI:"My operations and finance experience is why the tools I build actually get used.",
 t1w:"Early 2026 – Nov 2026",t1b:"Manager, PT Kentford Group Indonesia",t1p:"Led the sales, technician, warehouse, admin, marketplace and driver teams. Handled approvals and payments, petty cash, bank reconciliation, gross profit reports for HR, and the company balance sheet. Built Kentford ERP.",
-t2w:"Jun 2024 – early 2026",t2b:"Assistant Manager, PT Kentford Group Indonesia",t2p:"Foreign-owned (PMA) distributor of Singapower generators. Started building the AI bot, the singapower.com website and the content workflow.",
-t3w:"In progress",t3b:"Bachelor of Accounting, Universitas Terbuka",
-g1:"AI skills",g1a:"Building apps with AI",g1b:"Chatbots",g1c:"Prompt design",g1d:"Workflow automation",g1e:"AI content & design",g1f:"AI translation",
+t2w:"Jun 2024 – early 2026",t2b:"Assistant Manager, PT Kentford Group Indonesia",t2p:"Foreign-owned (PMA) distributor of Singapower generators. Started building the AI bot, the singapower.com website and the content workflow.",g1:"AI skills",g1a:"Building apps with AI",g1b:"Chatbots",g1c:"Prompt design",g1d:"Workflow automation",g1e:"AI content & design",g1f:"AI translation",
 g2:"Business & finance",g2a:"Bookkeeping & journals",g2b:"Bank reconciliation",g2c:"Balance sheet",g2d:"Gross profit",g2e:"Petty cash",g2f:"Team management",
 g3:"Tools & languages",g3a:"Indonesian",g3b:"English (spoken & written)",
 kkH:"Looking for an AI Specialist or AI Automation role",kkP:"I fit best in a team that needs someone who understands business processes and finance, and can build the solution directly with AI.",
@@ -512,7 +506,7 @@ mq:["Claude","Prompt design","AI chatbots","Google Analytics","Meta Ads","Lark",
 mC:"Customers",mO:"Operations",mM:"Marketing",mBot:"AI bot",mBotS:"customer service",mWebS:"website + analytics",mCon:"Daily content",mConS:"3 per day",mAds:"Meta Ads",mProf:"Company profile",mod:["HR","Sales","Accounting","Inventory","Service"],modN:["HR","Sales","Acct","Stock","Service"],
 title:"Mustika Dwi Kharisma Portfolio",map:"System map: Kentford ERP in the centre, customer tools on the left, marketing engine on the right",tabs:"Portfolio"};
 const ZH={gH:"看得见的成果",gI:"我搭建的网站和系统的真实截图。",gt1:"singapower.com",gt2:"功率计算器",gt3:"三种语言",gt4:"Kentford ERP",
-nh:"首页",na:"关于",np:"作品集",nc:"联系",tProj:"项目",tGal:"作品展示",tMap:"系统图",edT:"教育",eb4:"经历",sc:"向下滚动",hn:"全部借助AI搭建",
+nh:"首页",na:"关于",np:"作品集",nc:"联系",tProj:"项目",tGal:"作品展示",tMap:"系统图",skT:"技能",eb4:"经历",sc:"向下滚动",hn:"全部借助AI搭建",
 aH:"从账本到AI系统",
 st:"正在寻找AI专员职位",ctaP:"查看项目",ctaW:"WhatsApp 联系",top:"返回顶部 ↑",
 role1:"具有",role2:"财务与运营",role3:"背景的AI专员",
@@ -539,9 +533,7 @@ c3:"用AI搭建",c3p:"AI是我编程、写作、设计和翻译的伙伴，让�
 c4:"使用并改进",c4p:"系统直接投入团队日常使用，他们的反馈就是下一轮改进的依据。",
 lI:"运营和财务经验，正是我搭建的工具能真正被使用的原因。",
 t1w:"2026年初 – 2026年11月",t1b:"经理，PT Kentford Group Indonesia",t1p:"管理销售、技术、仓库、行政、电商和司机团队。负责审批与付款、备用金、银行对账、为人事部门计算毛利，以及公司资产负债表。搭建Kentford ERP。",
-t2w:"2024年6月 – 2026年初",t2b:"助理经理，PT Kentford Group Indonesia",t2p:"外资（PMA）Singapower发电机组经销商。开始搭建AI机器人、singapower.com网站和内容流程。",
-t3w:"在读",t3b:"会计学本科，印尼开放大学（Universitas Terbuka）",
-g1:"AI能力",g1a:"用AI开发应用",g1b:"聊天机器人",g1c:"提示词设计",g1d:"工作流自动化",g1e:"AI内容与设计",g1f:"AI翻译",
+t2w:"2024年6月 – 2026年初",t2b:"助理经理，PT Kentford Group Indonesia",t2p:"外资（PMA）Singapower发电机组经销商。开始搭建AI机器人、singapower.com网站和内容流程。",g1:"AI能力",g1a:"用AI开发应用",g1b:"聊天机器人",g1c:"提示词设计",g1d:"工作流自动化",g1e:"AI内容与设计",g1f:"AI翻译",
 g2:"业务与财务",g2a:"记账与会计分录",g2b:"银行对账",g2c:"资产负债表",g2d:"毛利",g2e:"备用金",g2f:"团队管理",
 g3:"工具与语言",g3a:"印尼语",g3b:"英语（口语与书面）",
 kkH:"寻找AI专员或AI自动化相关岗位",kkP:"我最适合这样的团队：需要一个既懂业务流程和财务、又能直接用AI搭建解决方案的人。",
@@ -641,6 +633,7 @@ const navUpd=()=>{
   const a=navLinks.find(l=>l.hash==='#'+active)||null;
   navLinks.forEach(l=>l===a?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current'));
   const t=hover||a;
+  navLinks.forEach(l=>l.classList.toggle('on',l===t));
   place(navInd,t);
   if(t) mascot.style.transform=`translateX(${(t.offsetLeft+t.offsetWidth/2-23).toFixed(1)}px)`;
 };
